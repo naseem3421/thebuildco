@@ -22,14 +22,14 @@ export function Header() {
   return (
     <header className="sticky top-0 z-40 w-full bg-white/95 backdrop-blur-md border-b border-neutral-200/80 shadow-xs transition-all duration-200">
       <Container size="wide">
-        <div className="flex items-center justify-between h-20">
+        <div className="flex items-center justify-between h-24 sm:h-28">
           {/* Brand Logo */}
           <Link
             href="/"
             className="flex items-center group focus-visible:outline-none py-1"
             aria-label={`${siteConfig.name} - Home`}
           >
-            <Logo variant="light" size="md" priority className="h-9 sm:h-11 hover:opacity-95 transition-opacity" />
+            <Logo variant="header" size="md" priority className="h-20 sm:h-24 hover:opacity-95 transition-opacity" />
           </Link>
 
           {/* Desktop Navigation */}
