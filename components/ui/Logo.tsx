@@ -42,7 +42,7 @@ export function Logo({
     md: isIcon
       ? { width: 44, height: 44 }
       : isHeader
-        ? { width: 288, height: 96 }
+        ? { width: 216, height: 72 }
         : { width: 200, height: 42 },
     lg: isIcon
       ? { width: 56, height: 56 }
