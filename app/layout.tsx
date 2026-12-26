@@ -4,6 +4,7 @@ import { siteConfig } from "@/config/site";
 import { Header } from "@/components/layout/Header";
 import { Footer } from "@/components/layout/Footer";
 import { StickyMobileCTA } from "@/components/layout/StickyMobileCTA";
+import { SiteChrome } from "@/components/layout/SiteChrome";
 import { OrganizationJsonLd, WebSiteJsonLd } from "@/components/seo/JsonLd";
 import { AnalyticsProvider } from "@/components/analytics/AnalyticsProvider";
 import "./globals.css";
@@ -94,10 +95,16 @@ export default function RootLayout({
         <AnalyticsProvider />
         <OrganizationJsonLd />
         <WebSiteJsonLd />
-        <Header />
+        <SiteChrome>
+          <Header />
+        </SiteChrome>
         <main className="flex-1 w-full">{children}</main>
-        <Footer />
-        <StickyMobileCTA />
+        <SiteChrome>
+          <Footer />
+        </SiteChrome>
+        <SiteChrome>
+          <StickyMobileCTA />
+        </SiteChrome>
       </body>
     </html>
   );
